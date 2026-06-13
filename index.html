@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adhyasta Adwaya Al Karim — Portfolio</title>
+  <meta name="description" content="Portfolio Adhyasta Adwaya Al Karim — Computer Science Student at University of Technology Yogyakarta, Machine Learning & Computer Vision enthusiast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="pixel-bracket">[</span>
+      <span class="logo-text">AAK</span>
+      <span class="pixel-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link" id="nav-about">About Me</a></li>
+      <li><a href="#portfolio" class="nav-link" id="nav-portfolio">Portofolio</a></li>
+      <li><a href="#sertifikat" class="nav-link" id="nav-sertifikat">Sertifikat</a></li>
+      <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="scanlines"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="glitch-wrapper">
+          <h1 class="glitch" data-text="Adhyasta Adwaya Al Karim">Adhyasta Adwaya Al Karim</h1>
+        </div>
+        <p class="hero-subtitle typewriter" id="typewriter"></p>
+        <p class="hero-desc">
+          Computer Science Student at University of Technology Yogyakarta<br/>
+          Machine Learning &amp; Computer Vision
+        </p>
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn btn-primary" id="cta-portfolio">[ VIEW WORK ]</a>
+          <a href="#contact" class="btn btn-outline" id="cta-contact">[ CONTACT ]</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <div class="photo-corner tl"></div>
+          <div class="photo-corner tr"></div>
+          <div class="photo-corner bl"></div>
+          <div class="photo-corner br"></div>
+          <img src="gambar/foto1.jpg" alt="Adhyasta Adwaya Al Karim" id="hero-img" />
+          <div class="photo-scanline"></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-text">SCROLL</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ME ========== -->
+  <section class="section" id="about">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-photo">
+        <div class="photo-frame about-frame">
+          <div class="photo-corner tl"></div>
+          <div class="photo-corner tr"></div>
+          <div class="photo-corner bl"></div>
+          <div class="photo-corner br"></div>
+          <img src="gambar/foto2.png" alt="About Adhyasta" id="about-img" />
+        </div>
+      </div>
+      <div class="about-text-box">
+        <div class="terminal-window">
+          <div class="terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">about.txt</span>
+          </div>
+          <div class="terminal-body">
+            <p class="terminal-line"><span class="t-prompt">~$</span> whoami</p>
+            <p class="terminal-output">Adhyasta Adwaya Al Karim</p>
+            <p class="terminal-line"><span class="t-prompt">~$</span> cat profile.txt</p>
+            <p class="terminal-output">
+              Mahasiswa Informatika di Universitas Teknologi Yogyakarta dengan minat besar di bidang Machine Learning dan Computer Vision. Aktif dalam berbagai kompetisi dan organisasi, serta memiliki pengalaman dalam pengembangan solusi berbasis AI.
+            </p>
+            <p class="terminal-line"><span class="t-prompt">~$</span> cat skills.txt</p>
+            <p class="terminal-output skill-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Computer Vision</span>
+              <span class="tag">YOLO</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">HTML/CSS/JS</span>
+              <span class="tag">React</span>
+              <span class="tag">Fuzzy Logic</span>
+            </p>
+            <p class="terminal-line blink-cursor"><span class="t-prompt">~$</span> <span class="cursor">█</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section class="section" id="portfolio">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Portofolio</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-card" id="card-1">
+        <div class="card-img-wrap">
+          <img src="gambar/foto3.png" alt="StressExpert AI — Sistem Pakar Fuzzy Logic" />
+          <div class="card-overlay">
+            <span class="card-tag">AI / Fuzzy Logic</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>StressExpert AI</h3>
+          <p>Sistem pakar berbasis Fuzzy Logic dengan 1.024 rules untuk deteksi tingkat stres.</p>
+        </div>
+      </div>
+      <div class="portfolio-card" id="card-2">
+        <div class="card-img-wrap">
+          <img src="gambar/foto4.png" alt="Deteksi Kerusakan Bodi Mobil" />
+          <div class="card-overlay">
+            <span class="card-tag">Computer Vision</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>Deteksi Kerusakan Mobil</h3>
+          <p>Hybrid YOLOv9c &amp; CNN-ResNet-CBAM untuk deteksi dan klasifikasi kerusakan bodi mobil.</p>
+        </div>
+      </div>
+      <div class="portfolio-card" id="card-3">
+        <div class="card-img-wrap">
+          <img src="gambar/foto5.png" alt="Car Damage Detection" />
+          <div class="card-overlay">
+            <span class="card-tag">Deep Learning</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>Active Contour Vision</h3>
+          <p>Implementasi algoritma active contour untuk segmentasi objek pada citra digital.</p>
+        </div>
+      </div>
+      <div class="portfolio-card" id="card-4">
+        <div class="card-img-wrap">
+          <img src="gambar/foto6.png" alt="Active Contour" />
+          <div class="card-overlay">
+            <span class="card-tag">Image Processing</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>Image Analysis Project</h3>
+          <p>Proyek analisis citra menggunakan teknik pengolahan gambar lanjutan berbasis Python.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERTIFIKAT ========== -->
+  <section class="section" id="sertifikat">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Sertifikat</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card" id="cert-1">
+        <img src="gambar/foto7.jpg" alt="Microsoft Learn - Pengantar Pembelajaran Mesin" />
+        <div class="cert-label">MS Learn: Pengantar ML</div>
+      </div>
+      <div class="cert-card" id="cert-2">
+        <img src="gambar/foto8.jpg" alt="Microsoft Learn - Language Services" />
+        <div class="cert-label">MS Learn: Language Services</div>
+      </div>
+      <div class="cert-card" id="cert-3">
+        <img src="gambar/foto9.jpg" alt="Microsoft Learn - Pemahaman Bahasa" />
+        <div class="cert-label">MS Learn: Pemahaman Bahasa</div>
+      </div>
+      <div class="cert-card" id="cert-4">
+        <img src="gambar/foto10.jpg" alt="Sertifikat 10" />
+        <div class="cert-label">Sertifikat Kompetensi</div>
+      </div>
+      <div class="cert-card" id="cert-5">
+        <img src="gambar/foto11.jpg" alt="Sertifikat 11" />
+        <div class="cert-label">Sertifikat Kompetensi</div>
+      </div>
+      <div class="cert-card" id="cert-6">
+        <img src="gambar/foto12.jpg" alt="Sertifikat 12" />
+        <div class="cert-label">Sertifikat Kompetensi</div>
+      </div>
+      <div class="cert-card" id="cert-7">
+        <img src="gambar/foto13.jpg" alt="Sertifikat 13" />
+        <div class="cert-label">Sertifikat Kompetensi</div>
+      </div>
+      <div class="cert-card" id="cert-8">
+        <img src="gambar/foto14.jpg" alt="Sertifikat 14" />
+        <div class="cert-label">Sertifikat Kompetensi</div>
+      </div>
+      <div class="cert-card" id="cert-9">
+        <img src="gambar/foto15.jpg" alt="Sertifikat 15" />
+        <div class="cert-label">Sertifikat Kompetensi</div>
+      </div>
+      <div class="cert-card" id="cert-10">
+        <img src="gambar/foto16.png" alt="ElevAIte Indonesia — Digital Skill for Future" />
+        <div class="cert-label">ElevAIte: Digital Skill for Future</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Contact</h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="contact-desc">Mari terhubung! Temukan saya di platform berikut.</p>
+    <div class="contact-grid">
+      <a href="https://instagram.com/" target="_blank" rel="noopener" class="contact-card" id="contact-instagram" aria-label="Instagram">
+        <div class="contact-icon-wrap">
+          <img src="gambar/foto17.jpg" alt="Instagram" />
+        </div>
+        <span class="contact-label">Instagram</span>
+        <span class="contact-handle">@adhyasta.adwaya</span>
+      </a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin" aria-label="LinkedIn">
+        <div class="contact-icon-wrap">
+          <img src="gambar/foto18.jpg" alt="LinkedIn" />
+        </div>
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-handle">Adhyasta Adwaya Al Karim</span>
+      </a>
+      <a href="https://github.com/" target="_blank" rel="noopener" class="contact-card" id="contact-github" aria-label="GitHub">
+        <div class="contact-icon-wrap github-icon">
+          <img src="gambar/foto19.jpg" alt="GitHub" />
+        </div>
+        <span class="contact-label">GitHub</span>
+        <span class="contact-handle">adhyasta-adwaya</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">[AAK]</span>
+      <span class="footer-text">© 2025 Adhyasta Adwaya Al Karim — Made with <span class="heart">♥</span> &amp; lots of ☕</span>
+      <span class="footer-ver">v1.0.0</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="Certificate preview" />
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
