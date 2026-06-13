@@ -268,6 +268,16 @@ body > * { position: relative; z-index: 2; }
   border-color: var(--cream);
   box-shadow: 0 0 15px rgba(240,232,208,0.2);
 }
+.btn-cv {
+  background: transparent;
+  color: var(--green);
+  border: 2px solid var(--green);
+}
+.btn-cv:hover {
+  background: var(--green);
+  color: #000;
+  box-shadow: 0 0 20px rgba(57,255,20,0.35);
+}
 
 /* Hero photo */
 .hero-photo { display: flex; justify-content: center; }
@@ -382,14 +392,27 @@ body > * { position: relative; z-index: 2; }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 3rem;
-  align-items: start;
+  align-items: stretch;
+}
+
+.about-photo {
+  display: flex;
+  width: 100%;
+}
+
+.about-photo .photo-frame {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .about-frame img {
   width: 100%;
-  max-width: 400px;
-  height: 420px;
+  flex: 1;
+  height: 100%;
+  min-height: 300px;
   object-fit: cover;
+  object-position: center top;
   filter: contrast(1.05) saturate(0.7) sepia(0.2);
 }
 
@@ -400,7 +423,11 @@ body > * { position: relative; z-index: 2; }
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
+
 .terminal-bar {
   display: flex;
   align-items: center;
@@ -424,10 +451,12 @@ body > * { position: relative; z-index: 2; }
   margin-right: auto;
 }
 .terminal-body {
+  flex: 1;
   padding: 1.2rem 1.5rem;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+  overflow-y: auto;
 }
 .terminal-line {
   font-family: var(--font-mono);
@@ -743,6 +772,15 @@ body > * { position: relative; z-index: 2; }
   .hero-photo { order: -1; }
   .photo-frame img { max-width: 260px; height: 300px; }
   .about-grid { grid-template-columns: 1fr; }
+  .about-photo { width: 100%; }
+  .about-photo .photo-frame { height: auto; width: 100%; }
+  .about-frame img {
+    flex: unset;
+    height: auto;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    min-height: unset;
+  }
   .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
   .cert-grid { grid-template-columns: repeat(3, 1fr); }
 }
